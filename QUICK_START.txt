@@ -1,0 +1,96 @@
+╔══════════════════════════════════════════════════════════════════╗
+║         FINTRACK - QUICK START GUIDE (1 PAGE)                   ║
+║              Personal Finance & Expense Tracker                   ║
+╚══════════════════════════════════════════════════════════════════╝
+
+STEP 1: INSTALL XAMPP
+─────────────────────
+□ Download from: https://www.apachefriends.org/download.html
+□ Run installer → Click Next on all screens → Click Finish
+□ Open "XAMPP Control Panel" from Start Menu
+□ Click START on Apache (turns green)
+□ Click START on MySQL (turns green)
+
+
+STEP 2: COPY PROJECT FILES
+──────────────────────────
+□ Copy the "Expense_tracker" folder
+□ Paste to: C:\xampp\htdocs\
+
+
+STEP 3: CREATE DATABASE
+───────────────────────
+□ Open browser → go to: http://localhost/phpmyadmin
+□ Click "New" (left sidebar)
+□ Type name: expense_tracker
+□ Click "Create"
+
+
+STEP 4: IMPORT DATABASE TABLES
+──────────────────────────────
+□ Click "expense_tracker" (left sidebar)
+□ Click "Import" (top menu)
+□ Click "Choose File"
+□ Select: C:\xampp\htdocs\Expense_tracker\sql\schema.sql
+□ Click "Import" button
+
+
+STEP 5: RUN THE APPLICATION
+───────────────────────────
+□ Open browser
+□ Go to: http://localhost/Expense_tracker
+□ Done! 🎉
+
+
+═══════════════════════════════════════════════════════════════════
+                         DAILY USE
+═══════════════════════════════════════════════════════════════════
+
+TO START:                          TO STOP:
+1. Open XAMPP Control Panel        1. Click STOP on Apache
+2. Start Apache                    2. Click STOP on MySQL
+3. Start MySQL                     3. Close XAMPP
+4. Open: http://localhost/Expense_tracker
+
+
+═══════════════════════════════════════════════════════════════════
+                     QUICK TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────┬─────────────────────────────────────┐
+│ PROBLEM                     │ SOLUTION                            │
+├─────────────────────────────┼─────────────────────────────────────┤
+│ Connection failed           │ Start MySQL in XAMPP                │
+│ Page shows PHP code         │ Start Apache in XAMPP               │
+│ Site can't be reached       │ Start both Apache & MySQL           │
+│ Access denied               │ Check database.php password is ''   │
+└─────────────────────────────┴─────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════
+                       IMPORTANT URLS
+═══════════════════════════════════════════════════════════════════
+
+Application:  http://localhost/Expense_tracker
+Login:        http://localhost/Expense_tracker/login.php
+Register:     http://localhost/Expense_tracker/register.php
+phpMyAdmin:   http://localhost/phpmyadmin
+
+
+═══════════════════════════════════════════════════════════════════
+                    DATABASE SETTINGS
+═══════════════════════════════════════════════════════════════════
+
+File: C:\xampp\htdocs\Expense_tracker\config\database.php
+
+Default settings (usually work):
+  Host:     localhost
+  User:     root
+  Password: (empty)
+  Database: expense_tracker
+
+
+                    ╔═══════════════════════╗
+                    ║  FINTRACK v1.0        ║
+                    ║  © 2024               ║
+                    ╚═══════════════════════╝

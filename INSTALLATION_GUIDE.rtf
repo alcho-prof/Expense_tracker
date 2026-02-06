@@ -1,0 +1,134 @@
+{\rtf1\ansi\deff0
+{\fonttbl{\f0 Arial;}{\f1 Courier New;}}
+{\colortbl;\red0\green0\blue0;\red0\green100\blue180;\red50\green150\blue50;\red200\green50\blue50;}
+
+\f0\fs28\b FinTrack - Personal Finance Tracker\b0\fs22\par
+\fs20\b Complete Installation Guide for Windows\b0\par
+\line
+
+\fs24\cf2\b TABLE OF CONTENTS\cf0\b0\fs20\par
+1. Download & Install XAMPP\par
+2. Set Up the Database\par
+3. Configure the Application\par
+4. Run the Application\par
+5. Troubleshooting\par
+\line
+
+\fs24\cf2\b STEP 1: DOWNLOAD & INSTALL XAMPP\cf0\b0\fs20\par
+\line
+XAMPP is a free software that includes PHP, MySQL, and a web server.\par
+\line
+\b 1.1 Download XAMPP:\b0\par
+\tab Open your browser and go to: https://www.apachefriends.org/download.html\par
+\tab Click "Download" for Windows (latest version)\par
+\tab Save the file to your Downloads folder\par
+\line
+\b 1.2 Install XAMPP:\b0\par
+\tab Double-click the downloaded file\par
+\tab If asked "Allow changes?", click Yes\par
+\tab Click Next on each screen\par
+\tab Make sure Apache, MySQL, PHP, and phpMyAdmin are checked\par
+\tab Install to C:\\xampp (default)\par
+\tab Wait for installation to complete\par
+\tab Click Finish\par
+\line
+\b 1.3 Start XAMPP:\b0\par
+\tab Open Start Menu and search for "XAMPP"\par
+\tab Click "XAMPP Control Panel"\par
+\tab Click "Start" next to Apache (should turn green)\par
+\tab Click "Start" next to MySQL (should turn green)\par
+\line
+
+\fs24\cf2\b STEP 2: COPY PROJECT FILES\cf0\b0\fs20\par
+\line
+\tab Copy the "Expense_tracker" folder\par
+\tab Paste it to: C:\\xampp\\htdocs\\\par
+\tab Final location: C:\\xampp\\htdocs\\Expense_tracker\\\par
+\line
+
+\fs24\cf2\b STEP 3: SET UP THE DATABASE\cf0\b0\fs20\par
+\line
+\b 3.1 Open phpMyAdmin:\b0\par
+\tab Open browser and go to: http://localhost/phpmyadmin\par
+\line
+\b 3.2 Create Database:\b0\par
+\tab Click "New" in the left sidebar\par
+\tab Type database name: expense_tracker\par
+\tab Click "Create"\par
+\line
+\b 3.3 Import Tables:\b0\par
+\tab Click on "expense_tracker" in left sidebar\par
+\tab Click "Import" tab at top\par
+\tab Click "Choose File"\par
+\tab Navigate to: C:\\xampp\\htdocs\\Expense_tracker\\sql\\\par
+\tab Select file: schema.sql\par
+\tab Click "Import" button at bottom\par
+\tab Wait for success message\par
+\line
+
+\fs24\cf2\b STEP 4: CONFIGURE DATABASE CONNECTION\cf0\b0\fs20\par
+\line
+\tab Open File Explorer\par
+\tab Go to: C:\\xampp\\htdocs\\Expense_tracker\\config\\\par
+\tab Right-click on "database.php" and "Open with Notepad"\par
+\line
+Check these settings (lines 7-10):\par
+\tab {\f1 DB_HOST = 'localhost'} \tab\tab (keep as is)\par
+\tab {\f1 DB_USER = 'root'} \tab\tab\tab (keep as is)\par
+\tab {\f1 DB_PASS = ''} \tab\tab\tab\tab (empty, keep as is)\par
+\tab {\f1 DB_NAME = 'expense_tracker'} \tab (keep as is)\par
+\line
+Save the file (Ctrl + S) and close Notepad.\par
+\line
+
+\fs24\cf2\b STEP 5: RUN THE APPLICATION\cf0\b0\fs20\par
+\line
+\tab Make sure XAMPP is running (Apache and MySQL both green)\par
+\tab Open your browser\par
+\tab Go to: http://localhost/Expense_tracker\par
+\tab The application should open!\par
+\line
+\b First Time:\b0\par
+\tab Click "Sign up" to create an account\par
+\tab Fill in your details and click "Create Account"\par
+\tab Login with your email and password\par
+\line
+
+\fs24\cf2\b DAILY USE\cf0\b0\fs20\par
+\line
+\b To Start:\b0\par
+\tab 1. Open XAMPP Control Panel\par
+\tab 2. Start Apache and MySQL\par
+\tab 3. Open browser: http://localhost/Expense_tracker\par
+\line
+\b To Stop:\b0\par
+\tab 1. Click Stop on Apache and MySQL in XAMPP\par
+\tab 2. Close XAMPP Control Panel\par
+\line
+
+\fs24\cf2\b TROUBLESHOOTING\cf0\b0\fs20\par
+\line
+\cf4\b "Connection failed" error:\cf0\b0\par
+\tab Make sure MySQL is running (green in XAMPP)\par
+\tab Check database name is "expense_tracker"\par
+\line
+\cf4\b Page shows code instead of website:\cf0\b0\par
+\tab Start Apache in XAMPP Control Panel\par
+\tab Refresh the page\par
+\line
+\cf4\b "Site can't be reached":\cf0\b0\par
+\tab Start both Apache and MySQL in XAMPP\par
+\tab Check URL is: http://localhost/Expense_tracker\par
+\line
+
+\fs24\cf3\b SUCCESS!\cf0\b0\fs20\par
+\line
+Your FinTrack application is now ready to use!\par
+\line
+\b Application URL:\b0  http://localhost/Expense_tracker\par
+\b phpMyAdmin:\b0  http://localhost/phpmyadmin\par
+\line
+\line
+---\par
+FinTrack v1.0 | Personal Finance Tracker\par
+}

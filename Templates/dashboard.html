@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="text-center mb-4">Dashboard</h1>
+<div class="row">
+    <div class="col-md-6">
+        <div class="glass-card p-3">
+            <h3>Total Income: ${{ total_income }}</h3>
+            <h3>Total Expense: ${{ total_expense }}</h3>
+            {% for alert in alerts %}
+            <div class="alert alert-warning">{{ alert }}</div>
+            {% endfor %}
+        </div>
+    </div>
+    <div class="col-md-6">
+        <canvas id="incomeExpenseChart"></canvas>
+    </div>
+</div>
+<div class="mt-4">
+    <a href="{{ url_for('main.add_transaction') }}" class="btn btn-primary">Add Transaction</a>
+    <a href="{{ url_for('main.reports') }}" class="btn btn-secondary">View Reports</a>
+</div>
+<script>
+    // Sample Chart.js for bar chart
+    const ctx = document.getElementById('incomeExpenseChart').getContext('2d');
+    new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: ['Income', 'Expense'],
+            datasets: [{
+                label: 'Amount',
+                data: [{{ total_income }}, {{ total_expense }}],
+                backgroundColor: ['#28a745', '#dc3545']
+            }]
+        }
+    });
+</script>
+{% endblock %}
